@@ -4,14 +4,27 @@
 
 # Carv3D
 
-**Developed for 3D printing.** A direct modeler for parts that have to work.
+**Direct 3D modeling for 3D printing.** Pull faces instead of maintaining a feature tree — exact solids, real threads, hardware pockets, mesh sculpting and print checks in one browser workspace.
 
 **English** · [Deutsch](README.de.md)
 
 <p align="center">
   <a href="https://carv3d-studio.github.io/Carv3D/"><img src="docs/assets/button-live-demo.en.svg" alt="Try the live demo" height="56" /></a><br />
-  Runs in your browser, no download, no account · <a href="https://carv3d.de/Beta.html#beta">Apply for the private beta</a> · <a href="docs/USER_MANUAL.md">User manual</a>
+  Runs in your browser, no download, no account ·
+  <a href="https://carv3d.de/Beta.html">Website</a> ·
+  <a href="https://carv3d.de/Beta.html#beta"><strong>Apply for the private beta</strong></a> ·
+  <a href="docs/USER_MANUAL.md">User manual</a> ·
+  <a href="docs/CAPABILITIES.md">Current capabilities</a>
 </p>
+
+<p align="center">
+  <img src="docs/assets/carv3d-workspace.webp" alt="Carv3D workspace showing the Maker Fox, dimensions and a section view" width="960" />
+</p>
+
+> [!IMPORTANT]
+> Carv3D is a **closed-source application currently in private early beta**. This public repository contains product information, documentation, issue templates and the public roadmap. It does not contain the application core or a public download.
+
+Carv3D is developed and maintained by **[Carv3D Studio](https://github.com/Carv3D-Studio)**. The public repository and the private application core live in the same organization while remaining clearly separated.
 
 ## Built for parts that need to work
 
@@ -31,33 +44,9 @@ A Raspberry Pi 4 Model B case in about two minutes, partly in time-lapse, record
 
 [![Carv3D film: a Raspberry Pi case from an empty build plate to print-ready parts](docs/media/carv3d-pi-case-poster.en.png)](docs/media/carv3d-pi-case.en.webm)
 
-[Watch the English film](docs/media/carv3d-pi-case.en.webm) · [German version](docs/media/carv3d-pi-case.de.webm)
+Download / play locally: [English (WebM)](docs/media/carv3d-pi-case.en.webm) · [German (WebM)](docs/media/carv3d-pi-case.de.webm) · [Subtitles (WebVTT)](docs/media/carv3d-pi-case.en.vtt) · [Example model (3MF)](docs/media/carv3d-pi-case-example.3mf)
 
 **Try it yourself:** the restricted [live demo](https://carv3d-studio.github.io/Carv3D/) runs in your browser, with no download and no account. Saving, opening, importing and exporting are disabled there, and nothing is stored; see the [demo terms](docs/DEMO_TERMS.md) and the [privacy notice](docs/DEMO_PRIVACY.md).
-
-Download: [English (WebM)](docs/media/carv3d-pi-case.en.webm) · [German (WebM)](docs/media/carv3d-pi-case.de.webm) · [Subtitles (WebVTT)](docs/media/carv3d-pi-case.en.vtt) · [Example model (3MF)](docs/media/carv3d-pi-case-example.3mf)
-
-<p align="center">
-  <img src="docs/assets/carv3d-workspace.webp" alt="Carv3D workspace showing the Maker Fox, dimensions and a section view" width="960" />
-</p>
-
-<p align="center">
-  <strong>Direct modeling for 3D printing.</strong><br />
-  Pull faces instead of maintaining a feature tree. Exact solids, real threads, hardware pockets, colours per face and print checks in one workspace that runs in your browser.
-</p>
-
-<p align="center">
-  <a href="https://carv3d.de/Beta.html">Website</a> ·
-  <a href="https://carv3d.de/Beta.html#beta"><strong>Apply for the private beta</strong></a> ·
-  <a href="docs/USER_MANUAL.md">User manual</a> ·
-  <a href="docs/CAPABILITIES.md">Current capabilities</a> ·
-  <a href="https://carv3d-studio.github.io/Carv3D/"><strong>Try the live demo</strong></a>
-</p>
-
-> [!IMPORTANT]
-> Carv3D is a **closed-source application currently in private early beta**. This public repository contains product information, documentation, issue templates and the public roadmap. It does not contain the application core or a public download.
-
-Carv3D is developed and maintained by **[Carv3D Studio](https://github.com/Carv3D-Studio)**. The public repository and the private application core live in the same organization while remaining clearly separated.
 
 ## What makes Carv3D different
 
@@ -133,7 +122,7 @@ Supported platforms remain planning targets until the stable release. See [Publi
 - [Report a bug](https://github.com/Carv3D-Studio/Carv3D/issues/new?template=bug_report.yml)
 - [Request a feature](https://github.com/Carv3D-Studio/Carv3D/issues/new?template=feature_request.yml)
 - [Security reporting](SECURITY.md)
-- Preview preparation: [terms](docs/DEMO_TERMS.md), [privacy](docs/DEMO_PRIVACY.md), [open-source library replacement](docs/OCCT_REPLACEMENT.md). These are prepared for the planned live preview; they do not announce a live deployment.
+- Live demo notices: [terms](docs/DEMO_TERMS.md), [privacy](docs/DEMO_PRIVACY.md), [open-source library replacement](docs/OCCT_REPLACEMENT.md).
 
 ## Repository and license
 

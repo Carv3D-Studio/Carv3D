@@ -4,14 +4,27 @@
 
 # Carv3D
 
-**Entwickelt für den 3D-Druck.** Ein Direktmodellierer für Teile, die funktionieren müssen.
+**Direktes 3D-Modellieren für den 3D-Druck.** Flächen ziehen statt Konstruktionsbaum pflegen – exakte Volumenkörper, echte Gewinde, Hardware-Taschen, Mesh-Formen und Druckprüfungen in einer Browser-Umgebung.
 
 [English](README.md) · **Deutsch**
 
 <p align="center">
   <a href="https://carv3d-studio.github.io/Carv3D/"><img src="docs/assets/button-live-demo.de.svg" alt="Live-Demo ausprobieren" height="56" /></a><br />
-  Läuft im Browser, ohne Download und ohne Konto · <a href="https://carv3d.de/Beta.html#beta">Für die private Beta bewerben</a> · <a href="docs/USER_MANUAL.de.md">Benutzerhandbuch</a>
+  Läuft im Browser, ohne Download und ohne Konto ·
+  <a href="https://carv3d.de/Beta.html">Webseite</a> ·
+  <a href="https://carv3d.de/Beta.html#beta"><strong>Für die private Beta bewerben</strong></a> ·
+  <a href="docs/USER_MANUAL.de.md">Benutzerhandbuch</a> ·
+  <a href="docs/CAPABILITIES.de.md">Aktuelle Funktionen</a>
 </p>
+
+<p align="center">
+  <img src="docs/assets/carv3d-workspace.webp" alt="Carv3D-Arbeitsumgebung mit Maker Fox, Maßen und Schnittansicht" width="960" />
+</p>
+
+> [!IMPORTANT]
+> Carv3D ist eine **Closed-Source-Anwendung in einer privaten frühen Beta**. Dieses öffentliche Repository enthält Produktinformationen, Dokumentation, Vorlagen für Meldungen und die öffentliche Roadmap. Der Anwendungskern und ein öffentlicher Download sind nicht enthalten.
+
+Carv3D wird von **[Carv3D Studio](https://github.com/Carv3D-Studio)** entwickelt und gepflegt. Das öffentliche Repository und der private Anwendungskern liegen in derselben Organisation, bleiben aber klar voneinander getrennt.
 
 ## Gebaut für Teile, die funktionieren müssen
 
@@ -31,33 +44,9 @@ Ein Gehäuse für den Raspberry Pi 4 Model B in etwa zwei Minuten, teilweise im 
 
 [![Carv3D-Film: ein Raspberry-Pi-Gehäuse vom leeren Druckbett zu druckfertigen Teilen](docs/media/carv3d-pi-case-poster.de.png)](docs/media/carv3d-pi-case.de.webm)
 
-[Film auf Deutsch ansehen](docs/media/carv3d-pi-case.de.webm) · [englische Fassung](docs/media/carv3d-pi-case.en.webm)
+Herunterladen / lokal abspielen: [Deutsch (WebM)](docs/media/carv3d-pi-case.de.webm) · [Englisch (WebM)](docs/media/carv3d-pi-case.en.webm) · [Untertitel (WebVTT)](docs/media/carv3d-pi-case.de.vtt) · [Beispielmodell (3MF)](docs/media/carv3d-pi-case-example.3mf)
 
 **Selbst ausprobieren:** Die eingeschränkte [Live-Demo](https://carv3d-studio.github.io/Carv3D/) läuft im Browser, ohne Download und ohne Konto. Speichern, Öffnen, Importieren und Exportieren sind dort gesperrt, und nichts wird gespeichert; siehe die [Bedingungen](docs/DEMO_TERMS.de.md) und den [Datenschutzhinweis](docs/DEMO_PRIVACY.de.md).
-
-Download: [Deutsch (WebM)](docs/media/carv3d-pi-case.de.webm) · [Englisch (WebM)](docs/media/carv3d-pi-case.en.webm) · [Untertitel (WebVTT)](docs/media/carv3d-pi-case.de.vtt) · [Beispielmodell (3MF)](docs/media/carv3d-pi-case-example.3mf)
-
-<p align="center">
-  <img src="docs/assets/carv3d-workspace.webp" alt="Carv3D-Arbeitsumgebung mit Maker Fox, Maßen und Schnittansicht" width="960" />
-</p>
-
-<p align="center">
-  <strong>Direktes Modellieren für den 3D-Druck.</strong><br />
-  Flächen ziehen statt Konstruktionsbaum pflegen. Exakte Volumenkörper, echte Gewinde, Hardware-Taschen, Farben pro Fläche und Druckprüfungen in einer Umgebung, die im Browser läuft.
-</p>
-
-<p align="center">
-  <a href="https://carv3d.de/Beta.html">Webseite</a> ·
-  <a href="https://carv3d.de/Beta.html#beta"><strong>Für die private Beta bewerben</strong></a> ·
-  <a href="docs/USER_MANUAL.de.md">Benutzerhandbuch</a> ·
-  <a href="docs/CAPABILITIES.de.md">Aktuelle Funktionen</a> ·
-  <a href="https://carv3d-studio.github.io/Carv3D/"><strong>Live-Demo ausprobieren</strong></a>
-</p>
-
-> [!IMPORTANT]
-> Carv3D ist eine **Closed-Source-Anwendung in einer privaten frühen Beta**. Dieses öffentliche Repository enthält Produktinformationen, Dokumentation, Vorlagen für Meldungen und die öffentliche Roadmap. Der Anwendungskern und ein öffentlicher Download sind nicht enthalten.
-
-Carv3D wird von **[Carv3D Studio](https://github.com/Carv3D-Studio)** entwickelt und gepflegt. Das öffentliche Repository und der private Anwendungskern liegen in derselben Organisation, bleiben aber klar voneinander getrennt.
 
 ## Was Carv3D besonders macht
 
@@ -66,7 +55,7 @@ Carv3D bearbeitet echte Volumenkörper direkt und bringt die Generatoren und die
 | Alleinstellungsmerkmal | Was das praktisch bedeutet |
 | --- | --- |
 | **Vorhandene STL-Modelle ohne Verzerrung ändern** | Ein importiertes Netz zwischen zwei Ebenen dehnen oder kürzen (Smart Stretch), ohne dass Bohrungen, Fasen und Rundungen außerhalb der Dehnzone ihre Form verlieren. Ein Loch im Netz gegen ein passendes Schraubloch tauschen und kleine Details entfernen geht über die Kontextleiste und das Maker-Menü. |
-| **Hardware mit einem Klick** | Schraublöcher, Gewindeeinsätze, Mutternaschen mit Schlitz, Magnettaschen und Kugellagersitze mit Druckzugaben, gesetzt auf die gewählte Fläche. Einzelne Lager- und Magnetmaße sind noch als unbestätigt gekennzeichnet. |
+| **Hardware mit einem Klick** | Schraublöcher, Gewindeeinsätze, Mutterntaschen mit Schlitz, Magnettaschen und Kugellagersitze mit Druckzugaben, gesetzt auf die gewählte Fläche. Einzelne Lager- und Magnetmaße sind noch als unbestätigt gekennzeichnet. |
 | **Zero-Support-Konstruktion** | Tropfenbohrungen, Fasen an den Unterkanten und Opferbrücken in Senkungen, damit Teile ohne Stützmaterial drucken. |
 | **Print-in-Place-Gelenke und Scharniere** | Gelenke und Filmscharniere, die zusammengebaut drucken, und Lochmuster (Waben, Voronoi und weitere), die einen stabilen Rahmen um das Muster lassen. |
 | **Foto zu Organizer** | Aus dem Foto eines Werkzeugs wird eine Aussparung in einem Gridfinity-artigen Behälter (bisher an synthetischen Bildern geprüft). |
@@ -133,7 +122,7 @@ Unterstützte Plattformen bleiben bis zur stabilen Veröffentlichung Planungszie
 - [Fehler melden](https://github.com/Carv3D-Studio/Carv3D/issues/new?template=bug_report_de.yml)
 - [Funktion vorschlagen](https://github.com/Carv3D-Studio/Carv3D/issues/new?template=feature_request_de.yml)
 - [Sicherheitsproblem melden](SECURITY.de.md)
-- Vorschauvorbereitung: [Bedingungen](docs/DEMO_TERMS.de.md), [Datenschutz](docs/DEMO_PRIVACY.de.md), [Austausch der Open-Source-Bibliothek](docs/OCCT_REPLACEMENT.de.md). Diese Unterlagen sind für die geplante Live-Vorschau vorbereitet und kündigen noch kein Deployment an.
+- Hinweise zur Live-Demo: [Bedingungen](docs/DEMO_TERMS.de.md), [Datenschutz](docs/DEMO_PRIVACY.de.md), [Austausch der Open-Source-Bibliothek](docs/OCCT_REPLACEMENT.de.md).
 
 ## Repository und Lizenz
 
