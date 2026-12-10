@@ -6,8 +6,7 @@ Thank you for your interest in Carv3D. During the early beta, public contributio
 
 ## Reporting bugs
 
-Please use the bug report form and include:
-
+Please, use the bug report form and include:
 - Carv3D version
 - operating system and browser
 - exact steps that lead to the problem
